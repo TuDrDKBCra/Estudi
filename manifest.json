@@ -1,0 +1,18 @@
+{
+  "name": "Estudi - Asistente y Repaso Clínico",
+  "short_name": "Estudi",
+  "description": "Dosificación clínica pediátrica y adulta en México, percentiles OMS, cartilla de vacunación CENAPRECE, calculadoras de líquidos y repaso clínico interactivo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0284c7",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230284c7'/><path d='M22 40L40 22a8.5 8.5 0 1 0-12-12L10 28a8.5 8.5 0 1 0 12 12Z' transform='translate(7 7)' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><path d='M25 25L39 39' fill='none' stroke='white' stroke-width='4' stroke-linecap='round'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

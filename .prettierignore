@@ -1,0 +1,5 @@
+node_modules
+dist
+flutter_app
+*.apk
+.git
